@@ -1,0 +1,174 @@
+Microsoft Windows [Version 10.0.26300.10253]
+(c) Microsoft Corporation. All rights reserved.
+
+D:\DemoProject>git config --global user.name "keerthi"
+
+D:\DemoProject>git config --global user.email "keerthibandari289@gmail.com"
+
+D:\DemoProject>git config --global user.email --list
+
+D:\DemoProject>git config --global --list
+user.email=--list
+user.name=keerthi
+
+D:\DemoProject>git config --global user.email "keerthibandari289@gmail.com"
+
+D:\DemoProject>git config --global --list
+user.email=keerthibandari289@gmail.com
+user.name=keerthi
+
+D:\DemoProject>git config --global init.defaultbranch main
+
+D:\DemoProject>git config --global --list
+user.email=keerthibandari289@gmail.com
+user.name=keerthi
+init.defaultbranch=main
+
+D:\DemoProject>git status
+fatal: not a git repository (or any of the parent directories): .git
+
+D:\DemoProject>git init
+Initialized empty Git repository in D:/DemoProject/.git/
+
+D:\DemoProject>git status
+On branch main
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+D:\DemoProject>git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        excel.xlsx
+        notepad.txt
+        word.docx
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+D:\DemoProject>git add word.docx
+
+D:\DemoProject>git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   word.docx
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        excel.xlsx
+        notepad.txt
+
+
+D:\DemoProject>git add .
+
+D:\DemoProject>git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   excel.xlsx
+        new file:   notepad.txt
+        new file:   word.docx
+
+
+D:\DemoProject>git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   excel.xlsx
+        new file:   notepad.txt
+        new file:   word.docx
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   notepad.txt
+
+
+D:\DemoProject>git commit -m "Text changed in notepad.txt"
+[main (root-commit) 0c49592] Text changed in notepad.txt
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 excel.xlsx
+ create mode 100644 notepad.txt
+ create mode 100644 word.docx
+
+D:\DemoProject>git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   notepad.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+D:\DemoProject>git add .
+
+D:\DemoProject>git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   notepad.txt
+
+
+D:\DemoProject>git commit -m "Text changed in notepad.txt"
+[main e463f5f] Text changed in notepad.txt
+ 1 file changed, 1 insertion(+)
+
+D:\DemoProject>git log
+commit e463f5f4fec28e933ff53ed13e53827ab7b2c87f (HEAD -> main)
+Author: keerthi <keerthibandari289@gmail.com>
+Date:   Wed Dec 30 10:46:42 2026 +0530
+
+    Text changed in notepad.txt
+
+commit 0c49592ba9b5774a8cff0ec35a7f7b51f2086fa6
+Author: keerthi <keerthibandari289@gmail.com>
+Date:   Wed Dec 30 10:45:24 2026 +0530
+
+    Text changed in notepad.txt
+
+D:\DemoProject>git log -1
+commit e463f5f4fec28e933ff53ed13e53827ab7b2c87f (HEAD -> main)
+Author: keerthi <keerthibandari289@gmail.com>
+Date:   Wed Dec 30 10:46:42 2026 +0530
+
+    Text changed in notepad.txt
+
+D:\DemoProject>git log -1000
+commit e463f5f4fec28e933ff53ed13e53827ab7b2c87f (HEAD -> main)
+Author: keerthi <keerthibandari289@gmail.com>
+Date:   Wed Dec 30 10:46:42 2026 +0530
+
+    Text changed in notepad.txt
+
+commit 0c49592ba9b5774a8cff0ec35a7f7b51f2086fa6
+Author: keerthi <keerthibandari289@gmail.com>
+Date:   Wed Dec 30 10:45:24 2026 +0530
+
+    Text changed in notepad.txt
+
+D:\DemoProject>git log --oneline
+e463f5f (HEAD -> main) Text changed in notepad.txt
+0c49592 Text changed in notepad.txt
+
+D:\DemoProject>git log --oneline -1
+e463f5f (HEAD -> main) Text changed in notepad.txt
+
+D:\DemoProject>git log --oneline -2
+e463f5f (HEAD -> main) Text changed in notepad.txt
+0c49592 Text changed in notepad.txt
+
+D:\DemoProject>
